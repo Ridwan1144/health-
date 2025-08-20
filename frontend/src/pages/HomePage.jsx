@@ -1,18 +1,26 @@
-import React, { useState } from "react";
+import React from "react";
 import Header from "../components/Header";
 import Hero from "../components/Hero";
-import UseCases from "../components/UseCases";
-import Features from "../components/Features";
-import Footer from "../components/Footer";
+import TransportModes from "../components/TransportModes";
+import Statistics from "../components/Statistics";
+import ExploreMore from "../components/ExploreMore";
+import CitiesGallery from "../components/CitiesGallery";
+import BlogSection from "../components/BlogSection";
+import WanderlustSection from "../components/WanderlustSection";
+import CookieConsent from "../components/CookieConsent";
 
 const HomePage = () => {
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen bg-gray-100">
       <Header />
       <Hero />
-      <UseCases />
-      <Features />
-      <Footer />
+      <TransportModes />
+      <Statistics />
+      <ExploreMore />
+      <CitiesGallery />
+      <BlogSection />
+      <WanderlustSection />
+      <CookieConsent />
     </div>
   );
 };
